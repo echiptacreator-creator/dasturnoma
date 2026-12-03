@@ -8,6 +8,13 @@
 <atom:link href="https://andijonfk.uz/lenta.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Fotoreportaj</title>
+<link>https://andijonfk.uz/sayt/fotoreportaj-22</link>
+<guid isPermaLink="true">https://andijonfk.uz/sayt/fotoreportaj-22</guid>
+<description></description>
+<pubDate>Thu, 03 Dec 2026 13:24:19 -0000</pubDate>
+</item>
+<item>
+<title>Fotoreportaj</title>
 <link>https://andijonfk.uz/sayt/fotoreportaj-21</link>
 <guid isPermaLink="true">https://andijonfk.uz/sayt/fotoreportaj-21</guid>
 <description></description>
@@ -208,13 +215,6 @@
 <guid isPermaLink="true">https://andijonfk.uz/sayt/mashgulotdan-lavhalar-20</guid>
 <description></description>
 <pubDate>Mon, 23 Nov 2026 20:18:34 -0000</pubDate>
-</item>
-<item>
-<title>Usmonali Ismonaliyev: «Bu oddiy öyin emas»</title>
-<link>https://andijonfk.uz/sayt/usmonali-ismonaliyev-bu-oddiy-oyin-emas</link>
-<guid isPermaLink="true">https://andijonfk.uz/sayt/usmonali-ismonaliyev-bu-oddiy-oyin-emas</guid>
-<description>Jamoa sardori bilan intervyu</description>
-<pubDate>Sun, 22 Nov 2026 17:52:37 -0000</pubDate>
 </item>
 </channel>
 </rss>
