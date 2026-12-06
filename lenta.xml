@@ -7,6 +7,13 @@
 <language>uz</language>
 <atom:link href="https://andijonfk.uz/lenta.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Statistik ma’lumotlar</title>
+<link>https://andijonfk.uz/sayt/statistik-malumotlar</link>
+<guid isPermaLink="true">https://andijonfk.uz/sayt/statistik-malumotlar</guid>
+<description>Raqamlar tilga kirganda!</description>
+<pubDate>Sun, 06 Dec 2026 17:08:01 -0000</pubDate>
+</item>
+<item>
 <title>“Andijon” jamoamiz qişki ta’tilga çiqdi</title>
 <link>https://andijonfk.uz/sayt/andijon-jamoamiz-qi-ki-tatilga-iqdi</link>
 <guid isPermaLink="true">https://andijonfk.uz/sayt/andijon-jamoamiz-qi-ki-tatilga-iqdi</guid>
@@ -208,13 +215,6 @@
 <guid isPermaLink="true">https://andijonfk.uz/sayt/oyindan-galereya-19</guid>
 <description></description>
 <pubDate>Wed, 25 Nov 2026 11:53:34 -0000</pubDate>
-</item>
-<item>
-<title>Hammasi ekstra taymlarda hal böldi</title>
-<link>https://andijonfk.uz/sayt/e</link>
-<guid isPermaLink="true">https://andijonfk.uz/sayt/e</guid>
-<description>Yarim final haqida</description>
-<pubDate>Wed, 25 Nov 2026 11:45:48 -0000</pubDate>
 </item>
 </channel>
 </rss>
