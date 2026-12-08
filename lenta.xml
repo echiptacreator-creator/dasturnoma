@@ -7,6 +7,13 @@
 <language>uz</language>
 <atom:link href="https://andijonfk.uz/lenta.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>&quot;Andijon&quot;ning &quot;Mavsum-2026&quot;dagi barça rasmiy öyinlari</title>
+<link>https://andijonfk.uz/sayt/maqola</link>
+<guid isPermaLink="true">https://andijonfk.uz/sayt/maqola</guid>
+<description>Öyin protokollari.</description>
+<pubDate>Tue, 08 Dec 2026 14:37:22 -0000</pubDate>
+</item>
+<item>
 <title>Statistik ma’lumotlar</title>
 <link>https://andijonfk.uz/sayt/statistik-malumotlar</link>
 <guid isPermaLink="true">https://andijonfk.uz/sayt/statistik-malumotlar</guid>
@@ -208,13 +215,6 @@
 <guid isPermaLink="true">https://andijonfk.uz/sayt/oyindan-galereya-20</guid>
 <description></description>
 <pubDate>Wed, 25 Nov 2026 12:11:17 -0000</pubDate>
-</item>
-<item>
-<title>Öyindan galereya</title>
-<link>https://andijonfk.uz/sayt/oyindan-galereya-19</link>
-<guid isPermaLink="true">https://andijonfk.uz/sayt/oyindan-galereya-19</guid>
-<description></description>
-<pubDate>Wed, 25 Nov 2026 11:53:34 -0000</pubDate>
 </item>
 </channel>
 </rss>
