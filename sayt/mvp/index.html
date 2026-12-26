@@ -4729,8 +4729,8 @@ function ol(k){try{return localStorage.getItem(k)||''}catch(e){return ''}}
 function E(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
 var Q=function(id){return document.getElementById(id)};var T=ol('fk_tok'),D=null;
 function chiz(d){D=d;if(!d.ok){Q('mv-g').innerHTML='';Q('mv-xb').textContent=d.xabar||'Hozirça ovoz beriş yöq.';return;}
-  var o=d.oyin||{},juft=o.uy?('Andijon '+(o.hisob||'')+' '+o.raqib):(o.raqib+' '+(o.hisob||'').split(':').reverse().join(':')+' Andijon');
-  Q('mv-oy').innerHTML='<span>⚽ '+E(juft)+'</span><span>📅 '+E(o.sana||'')+' · '+E(o.turnir||'')+'</span><span>🗳 '+d.jami+' ovoz</span>'+
+  var o=d.oyin||{},juft=o.davr?o.sarlavha:o.uy?('Andijon '+(o.hisob||'')+' '+o.raqib):(o.raqib+' '+(o.hisob||'').split(':').reverse().join(':')+' Andijon');
+  Q('mv-oy').innerHTML='<span>⚽ '+E(juft)+'</span>'+(o.sana?'<span>📅 '+E(o.sana)+' · '+E(o.turnir||'')+'</span>':'')+'<span>🗳 '+d.jami+' ovoz</span>'+
     (d.yopildi?'<span>Ovoz beriş yakunlangan</span>':(d.tugash?'<span>⏳ '+E(String(d.tugash).replace('T',' '))+' gaça</span>':''));
   var n=d.natija||null,jami=0;if(n)for(var k in n)jami+=n[k];
   if(d.golib)Q('mv-golib').innerHTML='🏅 Öyin qahramoni: <b>'+E(d.golib)+'</b>'+(d.mening?(d.mening===d.golib?' — siz töğri topdingiz! +3 ball':' — sizning tanlovingiz: '+E(d.mening)):'');
